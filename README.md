@@ -19,10 +19,11 @@ Pemberian diskon (`Discount_Amount`) sering dipakai untuk mendorong pembelian, t
 
 **🛠️ Tech Stack & Tools**
 
-Bahasa Pemrograman: Python
-Manipulasi & Analisis Data: Pandas, NumPy
-Visualisasi Data: Matplotlib, Seaborn
-Dashboard : Streamlite, Google Data Studio
+- Bahasa Pemrograman: Python
+- Manipulasi & Analisis Data: Pandas, NumPy
+- Visualisasi Data: Matplotlib, Seaborn.
+- Dashboard : Streamlite, Google Data Studio.
+
 
 
 **🔍 Metodologi Analisis**
